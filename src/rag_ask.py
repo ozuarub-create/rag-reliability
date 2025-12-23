@@ -64,7 +64,16 @@ def ask_with_context(question: str, top_k: int = 5) -> Dict:
 # -------------------------
 def call_model_api_stub(prompt: str) -> str:
     """
-    Replace this with a real model client call later.
-    For now, we return NO_ANSWER_FROM_CONTEXT to simulate no-match.
+    Demo stub:
+    - If question contains 'authentication', return a GOOD answer with source.
+    - Otherwise return a BAD answer without source.
     """
-    return "NO_ANSWER_FROM_CONTEXT"
+
+    if "authentication" in prompt.lower():
+        return (
+            "ServiceA uses token-based authentication. "
+            "[source: serviceA_auth.md#overview]"
+        )
+
+    return "ServiceA uses some authentication method."
+
