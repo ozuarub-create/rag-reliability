@@ -1,0 +1,4 @@
+id,question,expected_source_id,notes
+1,What authentication method does ServiceA use?,serviceA_auth.md#overview,example
+2,Where is the rate limit documented?,api_limits.md#limits,example
+3,What happens when a token expires?,serviceA_auth.md#token_refresh,example
